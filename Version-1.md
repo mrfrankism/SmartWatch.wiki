@@ -12,9 +12,9 @@ I was bored and I wanted to work on a project that would present fun challenges 
 </ul>
 
 * Menus to make the experience nice to use
-- hello
+    - hello
 * Buttons
-   - Navigation of menus
+    - Navigation of menus
 
 
 SOS Feature
