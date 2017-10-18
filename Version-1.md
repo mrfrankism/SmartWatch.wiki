@@ -11,10 +11,9 @@ I was bored and I wanted to work on a project that would present fun challenges 
 </ul>
 </ul>
 
-
-   * Menus to make the experience nice to use
+* Menus to make the experience nice to use
 - hello
- * Buttons
+* Buttons
    - Navigation of menus
 
 
