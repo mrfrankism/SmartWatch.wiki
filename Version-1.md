@@ -14,22 +14,22 @@ I was bored and I wanted to work on a project that would present fun challenges 
 After roughly brainstorming a few more ideas I started looking for parts:
 
 
-Screen
+###Screen
 I had used OLED screens before and I though they might be a good and simple screen to design the watch with: link
 
-Bluetooth
+###Bluetooth
 I did research on various modules, and resolved that I would focus on getting basic features like the screen and time to work before I added bluetooth and complicated the design
 
-Buttons
+###Buttons
 I started with SMT buttons: link
 
-Microcontroller
+###Microcontroller
 I looked at the Atmega 32u4 because it seemed to have a good amount of flash, various IO ports, I2C bus, and an SPI bus.
  
 For the images below, right-click -> "open image in a new tab" , will give you a better view of the image
-Finished Product Pic:
-Schematic screenshot:
+###Finished Product Pic:
+###Schematic screenshot:
 <img src="https://user-images.githubusercontent.com/13021723/31726946-5221909a-b3f6-11e7-8c5b-b34913d95f46.PNG" width="240" height="240">
 
-Board screenshot:
+###Board screenshot:
 <img src="https://user-images.githubusercontent.com/13021723/31726945-520eac00-b3f6-11e7-91d8-e3986ba66b93.PNG" width="240" height="240">
