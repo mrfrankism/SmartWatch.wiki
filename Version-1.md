@@ -29,7 +29,7 @@ I looked at the Atmega 32u4 because it seemed to have a good amount of flash, va
 
 Finished Product Pic:
 Schematic screenshot:
-<img src="https://user-images.githubusercontent.com/13021723/31726946-5221909a-b3f6-11e7-8c5b-b34913d95f46.PNG" width="640" height="480">
+<img src="https://user-images.githubusercontent.com/13021723/31726946-5221909a-b3f6-11e7-8c5b-b34913d95f46.PNG" width="480" height="480">
 
 Board screenshot:
-<img src="https://user-images.githubusercontent.com/13021723/31726945-520eac00-b3f6-11e7-91d8-e3986ba66b93.PNG" width="640" height="480">
+<img src="https://user-images.githubusercontent.com/13021723/31726945-520eac00-b3f6-11e7-91d8-e3986ba66b93.PNG" width="480" height="480">
