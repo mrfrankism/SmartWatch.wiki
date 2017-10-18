@@ -1,7 +1,7 @@
 I was bored and I wanted to work on a project that would present fun challenges to solve. I have always thought that smartwatches are cool pieces of tech, so I began defining what I wanted my watch to have...
 
 * Bluetooth
-    - To exchange data with my phone wirelessly</li>
+    - To exchange data with my phone wirelessly
 * Screen
     - To view notifications from my phone
 * Menus 
