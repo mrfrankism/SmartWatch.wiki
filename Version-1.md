@@ -10,9 +10,11 @@ I was bored and I wanted to work on a project that would present fun challenges 
    <li>To view notifications from my phone</li>
 </ul>
 </ul>
-   - Menus to make the experience nice to use
--Buttons
-   - Navigation of menus
+
+
+   * Menus to make the experience nice to use
+ * Buttons
+   ** Navigation of menus
 -SOS Feature
    - In the case of an emergency this feature would let me easily send a text message with my phone's GPS coordinates to a 
      contact to tell them I'm in trouble.
