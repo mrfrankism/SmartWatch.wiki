@@ -1,11 +1,11 @@
 Welcome to the SmartWatch wiki!
 
-This Project was started May 2017 and is still being worked on.
+This Project was started May 2017 and is still being worked on during my off time.
 
 Current Status:
-* Currently the watch has undergone 1 prototype.
-* 2nd prototype in the process of being fabbed.
-* Case for the watch is being designed to be 3D printed
+* Currently the watch has undergone 3 prototypes.
+* 3rd prototype has been fabbed and is in transit.
+* In the process of purchasing necessary parts for assembly
 
 Initial goals for this project are:
 * Working screen
@@ -16,6 +16,7 @@ Initial goals for this project are:
     * Probably going to need to make an app for full functionality
 * Decent battery life (6 hours)
 * Ability to charge easily from usb
+* Simple 3D printed case
 
 Extra goals:
 * SOS signal
