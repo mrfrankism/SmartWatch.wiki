@@ -16,7 +16,7 @@ After roughly brainstorming a few more ideas I started looking for parts:
 
 ### Screen
 I had used OLED screens before and I though they might be a good and simple screen to design the watch with:
-<a href="https://www.mouser.com/ProductDetail/Visionox/M0039F/?qs=sGAEpiMZZMup8ZLti7BNC6W2NJfoWrkotJ2zQGVtIv0%3d">Similar OLED</>
+<a href="https://www.mouser.com/ProductDetail/Visionox/M0039F/?qs=sGAEpiMZZMup8ZLti7BNC6W2NJfoWrkotJ2zQGVtIv0%3d">Similar OLED</a>
 
 I bought some similar OLEDs to the one above from Ebay because they were cheaper, but I can't find the same exact one I used, more importantly the driver inside the OLED I used was the SSD1306. This is important because there are some libraries available that work well with this driver.
 
