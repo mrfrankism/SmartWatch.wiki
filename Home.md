@@ -6,6 +6,7 @@ Current Status:
 * Currently the watch has undergone 3 prototypes.
 * 3rd prototype has been fabbed and is in transit.
 * In the process of purchasing necessary parts for assembly
+* Working on getting the WIKI up to date and with relevant design information
 
 Initial goals for this project are:
 * Working screen
