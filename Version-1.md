@@ -1,4 +1,6 @@
-I was bored and I wanted to work on a project that would present fun challenges to solve. I have always thought that smartwatches are cool pieces of tech, so I began defining what I wanted my watch to have...
+Version 1 was a bunch of my ideas, thrown together on eagle, and it was a very rough first attempt. 
+
+<a href="https://docs.google.com/spreadsheets/d/130s6b4G9Hr4In_pA4tbbqJ6GTCE45ugEaySTq_DvyGw/edit?usp=sharing">Parts List</a>
 
 * Bluetooth
     - To exchange data with my phone wirelessly
