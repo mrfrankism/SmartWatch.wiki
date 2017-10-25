@@ -1,6 +1,8 @@
 Version 1 was a bunch of my ideas, thrown together on eagle, and it was a very rough first attempt. 
 
-<a href="https://docs.google.com/spreadsheets/d/130s6b4G9Hr4In_pA4tbbqJ6GTCE45ugEaySTq_DvyGw/edit?usp=sharing">Parts List</a>
+This <a href="https://docs.google.com/spreadsheets/d/130s6b4G9Hr4In_pA4tbbqJ6GTCE45ugEaySTq_DvyGw/edit?usp=sharing">Parts List</a> is a google sheet with the parts used and an estimate of the total cost of making 1 or 3 boards.
+
+I used <a href="www.oshpark.com">OSH Park</a> to fabricate the board.
 
 * Bluetooth
     - To exchange data with my phone wirelessly
